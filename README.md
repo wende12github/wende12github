@@ -21,7 +21,7 @@
 
 ### 👨‍💻 About Me
 
-#### Portfolio: <a href="https://yetibebsinq.vercel.app" target="_blank">yetibebsinq.vercel.app</a>
+#### Portfolio: <a href="https://wendmagegn.vercel.app" target="_blank">wendmagegn.vercel.app</a>
 
 <table>
   <tr>
